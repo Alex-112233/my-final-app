@@ -1,0 +1,6 @@
+{
+  "name": "效率助手",
+  "description": "A serene sanctuary for productivity featuring a kanban board, voice memos, calendar, and focus timer.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": []
+}

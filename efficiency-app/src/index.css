@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-manrope: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #22648e;
+  --color-primary-dim: #0e5881;
+  --color-primary-container: #95cfff;
+  --color-on-primary: #f6f9ff;
+  --color-on-primary-container: #00466a;
+
+  --color-secondary: #4b654e;
+  --color-secondary-dim: #3f5943;
+  --color-secondary-container: #cceacd;
+  --color-on-secondary: #e8ffe7;
+  --color-on-secondary-container: #3e5842;
+
+  --color-surface: #f8f9fa;
+  --color-surface-dim: #d5dbdd;
+  --color-surface-bright: #f8f9fa;
+  --color-surface-variant: #dee3e6;
+  --color-on-surface: #2d3335;
+  --color-on-surface-variant: #5a6062;
+
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f1f4f5;
+  --color-surface-container: #ebeef0;
+  --color-surface-container-high: #e5e9eb;
+  --color-surface-container-highest: #dee3e6;
+
+  --color-outline: #767c7e;
+  --color-outline-variant: #adb3b5;
+
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    @apply font-inter bg-surface text-on-surface;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-manrope;
+  }
+}
+
+.bg-recording-gradient {
+  background: linear-gradient(135deg, #4b654e 0%, #3f5943 100%);
+}
+
+.timer-glow {
+  box-shadow: 0 0 80px -20px rgba(34, 100, 142, 0.15);
+}
+
+.glass-nav {
+  @apply bg-white/70 backdrop-blur-xl border-t border-white/20;
+}
+
+.glass-header {
+  @apply bg-white/70 backdrop-blur-xl border-b border-black/5;
+}
+
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
